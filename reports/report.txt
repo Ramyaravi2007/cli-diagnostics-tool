@@ -1,0 +1,17 @@
+===== DEVCHECK SYSTEM REPORT =====
+System: Windows
+Python: 3.13.7
+Free Disk Space: 129.77 GB
+
+ENVIRONMENT VARIABLES:
+PATH: OK
+USERPROFILE: OK
+
+DEVELOPER TOOLS:
+git: OK
+java: MISSING
+node: OK
+npm: OK
+python: OK
+
+Overall Status: ISSUES_FOUND

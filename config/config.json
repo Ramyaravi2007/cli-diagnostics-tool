@@ -1,0 +1,15 @@
+
+{
+    "required_tools": [
+        "git",
+        "python",
+        "java",
+        "node",
+        "npm"
+    ],
+    "required_env": [
+        "PATH",
+        "USERPROFILE"
+    ],
+    "minimum_disk_gb": 1
+}

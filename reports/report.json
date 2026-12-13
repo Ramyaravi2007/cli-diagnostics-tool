@@ -1,0 +1,23 @@
+{
+    "developer_tools": {
+        "git": true,
+        "java": false,
+        "node": true,
+        "npm": true,
+        "python": true
+    },
+    "disk": {
+        "free_gb": 129.77,
+        "status": true
+    },
+    "environment_variables": {
+        "PATH": true,
+        "USERPROFILE": true
+    },
+    "overall_status": "ISSUES_FOUND",
+    "python": {
+        "status": true,
+        "version": "3.13.7"
+    },
+    "system": "Windows"
+}
